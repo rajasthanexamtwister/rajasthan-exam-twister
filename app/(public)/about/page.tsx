@@ -3,7 +3,7 @@ import { getSiteUrl } from "@/server/lib/seo";
 import { BookOpen, FileText, Sparkles, Target, Award, Users, CheckCircle2, ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 
-export const revalidate = 60;
+export const revalidate = 86400;
 
 export const metadata: Metadata = {
   title: "About Us",

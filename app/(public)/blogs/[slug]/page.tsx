@@ -10,7 +10,7 @@ import { AdSenseUnit } from "@/components/public/adsense-unit";
 import { Clock, Calendar, ArrowLeft, User, Sparkles, BookOpen, ArrowRight, Layers, RefreshCw } from "lucide-react";
 import type { Metadata } from "next";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 3600;
 
 interface BlogDetailPageProps {
   params: {

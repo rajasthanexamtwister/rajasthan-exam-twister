@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { BlogService } from "@/server/services/blog-service";
 import { getSiteUrl } from "@/server/lib/seo";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 3600;
 
 export async function GET() {
   const baseUrl = getSiteUrl();

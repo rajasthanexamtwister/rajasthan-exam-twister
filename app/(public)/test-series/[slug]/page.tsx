@@ -24,7 +24,7 @@ import {
 import clsx from "clsx";
 import { TestSeriesPaperList } from "./test-series-paper-list";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 3600;
 
 interface TestSeriesDetailPageProps {
   params: {

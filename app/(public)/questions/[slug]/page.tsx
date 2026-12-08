@@ -18,7 +18,7 @@ import {
 import { QuestionSeoRepository } from "@/server/repositories/question-seo";
 import { getSiteUrl } from "@/server/lib/seo";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 86400;
 
 interface QuestionPageProps {
   params: {

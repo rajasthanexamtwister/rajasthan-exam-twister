@@ -32,7 +32,7 @@ import {
 import clsx from "clsx";
 import affiliateConfig from "@/config/affiliate-books.json";
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: {

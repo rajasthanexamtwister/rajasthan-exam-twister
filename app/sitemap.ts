@@ -5,7 +5,7 @@ import { Note } from "@/server/models/Note";
 import { Quiz } from "@/server/models/Quiz";
 import { getSiteUrl } from "@/server/lib/seo";
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const siteUrl = getSiteUrl();

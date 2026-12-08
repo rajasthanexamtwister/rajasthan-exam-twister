@@ -12,12 +12,11 @@ import {
   Youtube,
 } from "lucide-react";
 
-import { PresenceHeartbeat } from "@/components/analytics/presence-heartbeat";
 import { TelegramStickyBar } from "@/components/public/telegram-sticky-bar";
 import { PwaInstallBanner } from "@/components/public/pwa-install-banner";
 import { CookieSettingsButton } from "@/components/privacy/cookie-settings-button";
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 export default async function PublicLayout({
   children,
@@ -28,7 +27,6 @@ export default async function PublicLayout({
 
   return (
     <>
-      <PresenceHeartbeat />
       <TelegramStickyBar />
       <PwaInstallBanner />
       <div className="min-h-screen flex flex-col bg-[#FAF8F5] text-slate-900 selection:bg-amber-200 selection:text-amber-950">

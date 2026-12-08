@@ -4,7 +4,7 @@ import { CategoryRepository, PopulatedCategorySummary } from "@/server/repositor
 import { getSiteUrl } from "@/server/lib/seo";
 import { FolderTree, BookOpen, FileText, ArrowRight, ChevronRight, Sparkles } from "lucide-react";
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: "Exam Categories & Subjects",

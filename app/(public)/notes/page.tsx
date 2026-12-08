@@ -7,7 +7,7 @@ import clsx from "clsx";
 
 import { getSiteUrl } from "@/server/lib/seo";
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: "Revision Notes & Handbooks",

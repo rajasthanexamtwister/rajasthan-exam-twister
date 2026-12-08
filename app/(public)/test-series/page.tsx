@@ -18,7 +18,7 @@ import {
 } from "lucide-react";
 import clsx from "clsx";
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 const siteUrl = getSiteUrl();
 
